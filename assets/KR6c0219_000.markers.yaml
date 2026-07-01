@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0219/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6c0219_T_000-0684c, 'n': 0684c, ed: T, source_xml_id: T08.0230.0684c}
+  - {type: line-break, offset: 0, content: '', id: KR6c0219_T_000-0684c01, ed: T, 'n': 0684c01}
+  - {type: line-break, offset: 0, content: '', id: KR6c0219_T_000-0684c02, ed: T, 'n': 0684c02}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6c0219_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6c0219_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6c0219_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '2', id: KR6c0219_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '3', id: KR6c0219_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '0', id: KR6c0219_T_000-bkkpn6}
+  - {type: line-break, offset: 0, content: '', id: KR6c0219_T_000-0684c03, ed: T, 'n': 0684c03}
+  body: []
+  back: []
+hash: sha256:7b063e896729a40789216303bc1b30f1a87d4b545ae436a5ae488749545707a2

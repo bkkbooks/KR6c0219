@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0219/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 聖八千頌般若波羅蜜多一百八名真實圓義陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T08/T08n0230.xml
+    old_id: T08n0230
+hash: sha256:fb1d16eb39ddb61d8279294d8358ba32f1c19c1e7489430e6c231a00e9a6e28d

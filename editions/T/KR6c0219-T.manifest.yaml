@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6c0219/T/v1
+canonical_location: https://kanripo.org/bkk/KR6c0219/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 聖八千頌般若波羅蜜多一百八名真實圓義陀羅尼經
+  identifiers:
+    krp: KR6c0219
+    cbeta: T08n0230
+    cbeta_old_id: T08n0230
+    authorityid: CA0002955
+    json_key: T0230
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T08/T08n0230.xml
+    old_id: T08n0230
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0219_000-T.yaml, hash: 'sha256:fb1d16eb39ddb61d8279294d8358ba32f1c19c1e7489430e6c231a00e9a6e28d'}
+  - {seq: 1, filename: KR6c0219_001-T.yaml, hash: 'sha256:60277011c1b893881882aa2668c3b11e3659f4e7ecb0c923eba303f26307e630'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0219_000-T.markers.yaml, hash: 'sha256:9b1b32aea2083f79c30e5fb056a775f5ee32d873b921db1b84dbb41316af20df'}
+  - {seq: 1, role: markers, filename: assets/KR6c0219_001-T.markers.yaml, hash: 'sha256:a81b55f1a8ef361c93489c95aaee45d30c067d73c4a574e3ad1c94dff78bec52'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0219_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1124
+  label: '聖八千頌般若波羅蜜多一百八
+
+    名真實圓義陀羅尼經'
+  type: juan
+  level: 1
+hash: sha256:45ebf7fc56f7ed3a1545b1906371425f5e60f791eefeed6144997daaff74d16d
