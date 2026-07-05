@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0219_000.yaml, hash: 'sha256:fb1d16eb39ddb61d8279294d8358ba32f1c19c1e7489430e6c231a00e9a6e28d'}
-  - {seq: 1, filename: KR6c0219_001.yaml, hash: 'sha256:92253f23f287cb9b67db9fec42e75233a103a54d771fa5a4fd033dfa1014cc81'}
+  - {seq: 1, filename: KR6c0219_001.yaml, hash: 'sha256:60277011c1b893881882aa2668c3b11e3659f4e7ecb0c923eba303f26307e630'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6c0219_001.markers.yaml, hash: 'sha256:78812968295aed6eddbab34880802d4f4b416ffcd75a1b04abb41137d054b7bd'}
+  - {seq: 0, role: markers, filename: assets/KR6c0219_000.markers.yaml, hash: 'sha256:7b063e896729a40789216303bc1b30f1a87d4b545ae436a5ae488749545707a2'}
+  - {seq: 1, role: markers, filename: assets/KR6c0219_001.markers.yaml, hash: 'sha256:31e6c0fc7553cfab23524ebbc76b2134e5655a652c2c9860db636faf32a1e774'}
 table_of_contents:
 - ref:
     seq: 1
@@ -50,7 +51,4 @@ table_of_contents:
     名真實圓義陀羅尼經'
   type: juan
   level: 1
-hash: sha256:17c878295f410d4c434c2bb0a3a668c9eed9c8ebb2c4356a6571d85bdd47053c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b34d19b2b04d83310ce0e6704eaa17af130e88f88478ed0695b1106bb1f21f3a
