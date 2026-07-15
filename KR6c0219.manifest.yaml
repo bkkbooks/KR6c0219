@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6c0219/v1
 canonical_location: https://kanripo.org/bkk/KR6c0219/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 聖八千頌般若波羅蜜多一百八名真實圓義陀羅尼經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0219_000.yaml, hash: 'sha256:fb1d16eb39ddb61d8279294d8358ba32f1c19c1e7489430e6c231a00e9a6e28d'}
-  - {seq: 1, filename: KR6c0219_001.yaml, hash: 'sha256:60277011c1b893881882aa2668c3b11e3659f4e7ecb0c923eba303f26307e630'}
+  - {seq: 1, filename: KR6c0219_001.yaml, hash: 'sha256:1e7b8114660b00680200085220f17ddf94363768bcec7032b29932264f17fde3'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6c0219_000.markers.yaml, hash: 'sha256:7b063e896729a40789216303bc1b30f1a87d4b545ae436a5ae488749545707a2'}
-  - {seq: 1, role: markers, filename: assets/KR6c0219_001.markers.yaml, hash: 'sha256:31e6c0fc7553cfab23524ebbc76b2134e5655a652c2c9860db636faf32a1e774'}
+  - {seq: 1, role: markers, filename: assets/KR6c0219_001.markers.yaml, hash: 'sha256:bccd8229568ebcfc5c79b356c682112a0d7484e747d422cd4c600fd88c4d392d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -51,4 +51,7 @@ table_of_contents:
     名真實圓義陀羅尼經'
   type: juan
   level: 1
-hash: sha256:b34d19b2b04d83310ce0e6704eaa17af130e88f88478ed0695b1106bb1f21f3a
+hash: sha256:828d9483538708b2704336fbfc2a3c0614ecdfab544e570357a255c16fcd2e2a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
